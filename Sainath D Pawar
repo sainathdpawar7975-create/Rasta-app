@@ -1,0 +1,124 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sainath D Pawar — Profile</title>
+  <style>
+    :root{
+      --bg:#0f172a;       /* slate-900 */
+      --card:#111827;     /* gray-900 */
+      --muted:#94a3b8;    /* slate-400 */
+      --text:#e5e7eb;     /* gray-200 */
+      --accent:#22c55e;   /* green-500 */
+      --chip:#1f2937;     /* gray-800 */
+      --ring:#2dd4bf;     /* teal-400 */
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      background: radial-gradient(1200px 600px at 10% -10%, #1e293b 0, transparent 60%),
+                  radial-gradient(800px 400px at 110% 10%, #0b3b2f 0, transparent 50%),
+                  var(--bg);
+      color: var(--text);
+      line-height:1.6;
+    }
+    .wrap{max-width:1000px;margin:0 auto;padding:24px}header{
+  display:grid;gap:12px;justify-items:center;text-align:center;margin:24px 0 32px
+}
+.avatar{
+  width:150px;height:150px;border-radius:50%;
+  background: linear-gradient(135deg,var(--accent),var(--ring));
+  padding:3px; box-shadow:0 8px 24px rgba(0,0,0,.4)
+}
+.avatar > img{
+  width:100%;height:100%;border-radius:inherit;background:var(--card);
+  display:grid;place-items:center;font-weight:700;font-size:28px;color:var(--muted)
+}
+h1{font-size:clamp(28px,5vw,40px);margin:0}
+.tagline{color:var(--muted);font-weight:600}
+
+.grid{display:grid;gap:18px;grid-template-columns:1fr}
+@media(min-width:800px){.grid{grid-template-columns:2fr 1fr}}
+
+.card{
+  background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.01));
+  border:1px solid rgba(255,255,255,.06);
+  border-radius:16px; padding:20px; backdrop-filter: blur(6px);
+  box-shadow:0 10px 30px rgba(0,0,0,.35)
+}
+.card h2{margin:0 0 8px; font-size:22px}
+.muted{color:var(--muted)}
+
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.chip{background:var(--chip);border:1px solid rgba(255,255,255,.08);padding:8px 12px;border-radius:999px;font-weight:600}
+
+.project{display:grid;gap:8px;margin-top:10px;padding:14px;border:1px dashed rgba(255,255,255,.12);border-radius:12px}
+.project a{color:var(--ring);text-decoration:none}
+.project a:hover{filter:brightness(1.2)}
+
+footer{margin:28px 0 10px;text-align:center;color:var(--muted);font-size:14px}
+.cta{
+  display:inline-block;margin-top:12px;background:var(--accent);color:#032212;
+  padding:10px 14px;border-radius:12px;font-weight:700;text-decoration:none
+}
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar">
+      <img src="https://i.ibb.co/SwfHtFXR/Gemini-Generated-Image-rsdd41rsdd41rsdd.png" alt="Gemini-Generated-Image-rsdd41rsdd41rsdd" border="0"></div>
+      <h1>Sainath D Pawar</h1>
+      <div class="tagline">Future star of computer world ✨💻</div>
+    </header><div class="grid">
+  <!-- Left column -->
+  <section class="card" aria-labelledby="about">
+    <h2 id="about">About Me</h2>
+    <p>
+      Hi! My name is <strong>Sainath D Pawar</strong>. I am 14 years old and deeply passionate about computers. Without any coaching or guidance, I have already learned <strong>HTML</strong> and <strong>CSS</strong> by myself. My <strong>Computer Sir, Anil Kumar Bali</strong>, is my biggest inspiration and he motivates me to keep learning more.
+    </p>
+    <p>
+      I love to <strong>create new things</strong>, especially with the help of technology. I have even created a simple game called <strong>Maze</strong>. My goal is to improve my skills every day and grow into the <strong>future star of the computer world</strong>.
+    </p>
+    <p>
+      Along with web development, I also enjoy experimenting with projects like my game <strong>Maze</strong>, which reflects my creativity and curiosity. I proudly dedicate my progress to the guidance of my respected computer sir, <strong>Anil Kumar Bali</strong>.
+    </p>
+  </section>
+
+  <!-- Right column -->
+  <aside class="card" aria-labelledby="contact">
+    <h2 id="contact">Contact</h2>
+    
+    <div class="chips">
+      <span class="chip">Email: sainathdpawar7975@gmail.com</span>
+      <span class="chip">City: Shahabad,Karnataka</span>
+    </div>
+    <a class="cta" href="mailto:sainathdpawar7975@gmail.com">Massage Me</a>
+  </aside>
+</div>
+
+<section class="card" aria-labelledby="skills">
+  <h2 id="skills">Skills</h2>
+  <div class="chips">
+    <span class="chip">HTML</span>
+    <span class="chip">CSS</span>
+    <span class="chip">Learning JavaScript</span>
+    <span class="chip">Creative Thinking</span>
+  </div>
+</section>
+
+<section class="card" aria-labelledby="projects">
+  <h2 id="projects">Projects</h2>
+  <div class="project">
+    <div><strong>Maze</strong> — a simple game I created.</div>
+    <div><a href="https://scratch.mit.edu/projects/1087862412" target="_blank">Play Maze on Scratch</a></div>
+  </div>
+</section>
+
+<footer>© 2025 Sainath D Pawar. All rights reserved.</footer>
+
+  </div>
+</body>
+</html>
